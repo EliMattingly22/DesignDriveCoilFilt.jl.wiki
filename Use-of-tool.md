@@ -26,4 +26,4 @@ One can choose to then optimize for stability with:
 
     Julia>  MinX, DriveFreq, CurrentVec, Results, SPICE_DF,inputs,InpList,FreqList = DesignDriveFilter_OptimDrift(LDrive,RDrive,TargetZ,DriveFreq;PerturbTxReactance=0.001)
 
-Although sometimes the optimum is on a sharp peak, so it may be easier to optimize manually. In any case, that is the general functioning of the tool. 
+Although sometimes the optimum the function finds is on a sharp peak (the cost functions could use some improvement), so it may be easier to optimize manually. In any case, that is the general functioning of the tool. 
