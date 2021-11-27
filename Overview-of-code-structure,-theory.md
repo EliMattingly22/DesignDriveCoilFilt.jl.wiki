@@ -45,10 +45,10 @@ stored in a “DataFrame” and structured as follows:
 | Row | Type |  Value   | Node 1 | Node 2 |   Name   |  ESR  |
 |:---:|:----:|:--------:|:------:|:------:|:--------:|:-----:|
 |  1  |  V   |    1     |   3    |  999   |   “V1”   |   0   |
-|  2  |  L   | 0.000217 |   10   |   11   | “LFilt1” | 0.050 |
+|  2  |  L   | 0.000100 |   10   |   11   | “LFilt1” | 0.100 |
 
 Example of a basic SPICE Dataframe. The Node 999 represents ground, and
-all values are numeric except the name, which is a string.
+all values are numeric except the name and type, which are strings.
 
 </div>
 
