@@ -1,5 +1,5 @@
 ## Still under construction
-
+# [How to use filter designer](https://github.com/EliMattingly22/DesignDriveCoilFilt.jl/wiki/Use-of-tool)
 # Motivation 
 The "filter" which I'm using colloquially to include the other associated circuit elements such as transformers and impedance matching, is essential to a successful system. It allows for stability in the current, background signal suppression, etc. Without a proper system the noise may be orders of magnitude higher, and the current is very likely to be unstable as it heats up, and substantially more effort will go to cooling components. The following sections motivate the use and design. 
 
