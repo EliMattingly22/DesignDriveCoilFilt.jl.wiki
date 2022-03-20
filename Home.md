@@ -17,14 +17,14 @@ a third the amplitude of the fundamental, so 500 ng at 3f0 will be:
 
 3f0, SynomagD = 100Am^2/kg*500*10^(-12)kg /3 = 1.7*10^(-8)
  
-The drive coil produces a magnetic moment of Turns*Current*cross-sectional area
-on the order of 100*A**m*<sup>2</sup> with 0.1% THD if driven directly
+The drive coil produces a magnetic moment of (Turns x Current x cross-sectional area)
+on the order of 100Am<sup>2</sup> with 0.1% THD if driven directly
 from a reasonable amplifier, and the gradiometer achieves (-60dBc)
 cancellation (optimistically, as it is less effective at cancelling
 harmonics than the fundamental). These combined mean the 3f0 component
 of the drive coil’s magnetic moment is on the order of
-1 \* 10<sup>−4</sup>*A**m*<sup>2</sup>, many orders of magnitude higher
+1 \* 10<sup>−4</sup>Am<sup>2</sup>, many orders of magnitude higher
 than the target signal level. Thus a strong filter is used to mitigate
 this. These approximations suggest the filter should attenuate the
-magnitude of the distortions in the field by approximately 80dBc by the
+magnitude of the distortions in the field by approximately 80 dBc by the
 3f0 component. 
